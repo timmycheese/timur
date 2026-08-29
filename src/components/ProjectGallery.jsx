@@ -1,0 +1,2 @@
+import ProjectCard from './ProjectCard';
+export default function ProjectGallery({ projects, onOpen }) { return <section className="work section" id="work"><div className="section-heading"><p className="kicker">02 / SELECTED WORK</p><h2>FRAME<br /><i>BY FRAME.</i></h2><p>Six worlds, held in a single frame.<br />Enter the archive.</p></div><div className="projects-grid">{projects.map((project, index) => <ProjectCard key={project.id} project={project} number={index + 1} onOpen={onOpen} />)}</div></section>; }
